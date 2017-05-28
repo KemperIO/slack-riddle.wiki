@@ -15,14 +15,14 @@
     "text": "What is AWS Lambda?",
     "attachments": [
         {
-            "text": "",
-            "fallback": "You are unable to get the answer",
-            "callback_id": "wopr_game",
+            "text": "...",
+            "fallback": "Unable to get answer",
+            "callback_id": "mycallbackid",
             "color": "#00FF00",
             "attachment_type": "default",
             "actions": [
                 {
-                    "name": "game",
+                    "name": "answer",
                     "text": "Get Answer",
                     "type": "button",
                     "value": "1"
