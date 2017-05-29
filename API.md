@@ -3,6 +3,7 @@
 * [Message Builder](https://api.slack.com/docs/messages/builder)
 * [Message Buttons](https://api.slack.com/docs/message-buttons)
 * [URL Verification](https://api.slack.com/events/url_verification)
+* [Slash Commands - Responding to a Command](https://api.slack.com/slash-commands#responding_to_a_command)
 
 ## GetRiddle
 
