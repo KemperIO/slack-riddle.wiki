@@ -12,6 +12,7 @@
 
 ```json
 {
+    "response_type": "in_channel",
     "text": "What is AWS Lambda?",
     "attachments": [
         {
