@@ -6,9 +6,9 @@
 
 ## GetRiddle
 
-###### Request
+###### Request body
 
-###### Response
+###### Response body
 
 ```json
 {
@@ -32,6 +32,12 @@
     ]
 }
 ```
+
+## Get Answer
+
+###### Request body
+
+###### Response body
 
 # AWS
 * [Input Format of a Lambda Function for Proxy Integration](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-set-up-simple-proxy.html#api-gateway-simple-proxy-for-lambda-input-format)
